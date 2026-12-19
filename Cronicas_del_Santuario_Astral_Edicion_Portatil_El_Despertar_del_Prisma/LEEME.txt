@@ -1,0 +1,24 @@
+CRÓNICAS DEL SANTUARIO ASTRAL — EL DESPERTAR DEL PRISMA
+Capítulos I, II y III · edición portátil
+
+1. Extraé el ZIP y abrí el HTML en Chrome, Edge o Firefox.
+2. No requiere instalación ni conexión a internet.
+3. Para continuar una partida anterior, exportala desde el menú de guardados
+   de tu edición anterior e importala en esta versión. Los guardados de prueba
+   permanecen separados de la partida normal.
+4. F2 abre el modo Desarrollador: seleccioná la etapa V, saltá a las mazmorras,
+   desbloqueá las misiones III de prueba o previsualizá a Tiana en grado III.
+
+CONTENIDO
+- Etapa V, Portadora de Cristal, disponible al investigar el núcleo de la Caverna.
+- Tiana: manifestación III al restaurar el Tercer Sello.
+- Nueve nuevas misiones opcionales, 2 interiores de mazmorra (Acueducto del Roble
+  y Relicario del Prisma), acertijos, tesoros y desafíos regionales.
+- Nuevas decisiones políticas que modifican habitantes, testimonios y precios.
+- Misiones personales de Mira y Eira, con recompensas permanentes.
+- Estrategias de tres fases para diez jefes y encuentros especiales del Ocaso.
+- Se mantienen los caminos y puentes revisados de los tres capítulos.
+- Los tres finales continúan reservados para el Capítulo VI.
+
+Las partidas anteriores que ya habían alcanzado el núcleo se migran automáticamente
+a etapa V, aplicando el incremento permanente una sola vez.
